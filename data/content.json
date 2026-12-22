@@ -45,10 +45,10 @@
       "host": "enoete.github.io"
     }
   ],
-  "generatedAt": "2026-12-21T17:57:08.689Z",
+  "generatedAt": "2026-12-22T02:11:18.547Z",
   "sourceBin": "6aabfbafac6210605ad8be26",
   "topicCount": 6,
-  "failures": 1,
+  "failures": 0,
   "topics": [
     {
       "id": "stacks-queues-lists",
@@ -105,7 +105,7 @@
         "sections": 15,
         "updated": "2026-09-18"
       },
-      "fetchedAt": "2026-12-21T17:57:07.651Z"
+      "fetchedAt": "2026-12-22T02:11:17.398Z"
     },
     {
       "id": "hold-and-compare",
@@ -153,7 +153,7 @@
         "sections": 8,
         "updated": "2026-09-19"
       },
-      "fetchedAt": "2026-12-21T17:57:07.704Z"
+      "fetchedAt": "2026-12-22T02:11:17.452Z"
     },
     {
       "id": "searching-sorting",
@@ -206,7 +206,7 @@
         "sections": 10,
         "updated": "2026-09-17"
       },
-      "fetchedAt": "2026-12-21T17:57:07.782Z"
+      "fetchedAt": "2026-12-22T02:11:17.506Z"
     },
     {
       "id": "adt-lab",
@@ -257,7 +257,7 @@
         "sections": 8,
         "updated": "2026-09-30"
       },
-      "fetchedAt": "2026-12-21T17:57:07.811Z"
+      "fetchedAt": "2026-12-22T02:11:17.572Z"
     },
     {
       "id": "sdlc-lifecycle",
@@ -334,7 +334,7 @@
         "sections": 12,
         "updated": "2026-10-21"
       },
-      "fetchedAt": "2026-12-21T17:57:07.874Z"
+      "fetchedAt": "2026-12-22T02:11:17.634Z"
     },
     {
       "id": "system-diagrams",
@@ -411,7 +411,7 @@
         "sections": 10,
         "updated": "2026-10-21"
       },
-      "fetchedAt": "2026-12-21T17:57:07.976Z"
+      "fetchedAt": "2026-12-22T02:11:17.684Z"
     }
   ]
 }
